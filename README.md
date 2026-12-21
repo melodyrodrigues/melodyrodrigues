@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou a Melody! 👋
 
-<!--
-**melodyrodrigues/melodyrodrigues** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Negócios • Direito • UX/UI Design • Inteligência Artificial
 
-Here are some ideas to get you started:
+**AI Builder em formação | Legal Tech | Business & Innovation**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Conecto diferentes áreas do conhecimento para compreender problemas complexos e construir soluções digitais que simplificam experiências, otimizam processos e apoiam decisões estratégicas.
+
+🎓 Bacharel em Administração e Direito.<br>
+📚 Pós-graduada em Startups e Legal Tech e em Redes de Computadores e Teleinformática.<br>
+🚀 Entusiasta de inovação, hackathons e inteligência artificial.<br>
+🧩 Explorando novas possibilidades de construção de produtos digitais com IA.
+
+---
+
+### 💜 Conheça meu trabalho
+
+🌐 [Acesse meu portfólio](https://portfolio-melody.vercel.app/)**
+
+---
+
