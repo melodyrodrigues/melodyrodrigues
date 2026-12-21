@@ -2,7 +2,7 @@
 
 ### Negócios • Direito • UX/UI Design • Inteligência Artificial
 
-**AI Builder em formação | Legal Tech | Business & Innovation**
+**Legal Tech & Legal Operations | Product Design & AI Product**
 
 ---
 
