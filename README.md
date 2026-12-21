@@ -1,8 +1,6 @@
 # Olá, eu sou a Melody! 👋
 
-### Negócios • Direito • UX/UI Design • Inteligência Artificial
-
-**Legal Tech & Legal Operations | Product Design & AI Product**
+### Legal Tech & Legal Operations | Product Design & AI Product
 
 ---
 
