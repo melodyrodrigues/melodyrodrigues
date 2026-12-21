@@ -1,5 +1,7 @@
 ## Olá, eu sou a Melody! 👋
 
+##Administradora por estratégia, bacharel em Direito por argumentação e Builder por um bug incurável de curiosidade.
+
 ### Legal Tech & Legal Operations | Product Design & AI Product
 
 ---
