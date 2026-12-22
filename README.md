@@ -2,7 +2,7 @@
 
 ### Legal Tech & Legal Operations | Product Design & AI Product
 
-**Administradora por estratégia, bacharel em Direito por argumentação e Builder por um bug incurável de curiosidade.** 🚀
+**Administradora por estratégia, bacharel em Direito por argumentação e criadora de soluções por um bug incurável de curiosidade.** 🚀
 
 ---
 
