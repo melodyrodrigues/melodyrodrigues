@@ -13,7 +13,7 @@ Conecto **Negócios, Direito, Design e Inteligência Artificial** para compreend
 🎓 Bacharel em **Administração e Direito**.  
 📚 Pós-graduada em **Startups e Legal Tech** e em **Redes de Computadores e Teleinformática**.  
 🚀 Entusiasta de inovação, hackathons e inteligência artificial.  
-🤖 AI Builder em formação, explorando novas formas de criar produtos digitais.  
+🤖 AI Builder explorando novas formas de criar produtos digitais.  
 💡 Curiosidade em modo infinito e aprendizado em beta permanente.
 
 ---
